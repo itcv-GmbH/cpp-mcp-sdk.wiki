@@ -5,23 +5,23 @@ Welcome to the documentation for the Model Context Protocol (MCP) C++ SDK. This 
 ## Getting Started
 
 If you want to get up and running quickly with runnable examples, start here:
-- **[Quickstart: MCP Server](quickstart_server)** - Run stdio, Streamable HTTP, and dual-transport server examples.
-- **[Quickstart: MCP Client](quickstart_client)** - Connect a client to an MCP server, handle OAuth flow, and use bidirectional APIs.
+- **[Quickstart: MCP Server](Quickstart-Server)** - Run stdio, Streamable HTTP, and dual-transport server examples.
+- **[Quickstart: MCP Client](Quickstart-Client)** - Connect a client to an MCP server, handle OAuth flow, and use bidirectional APIs.
 
 ## Architecture & API Reference
 
-- **[API Overview](api_overview)** - Comprehensive explanation of the SDK's module boundaries, runners, ownership model, and threading behavior.
-- **[Dependencies](dependencies)** - Lists the required and optional libraries (e.g., Boost, jsoncons, OpenSSL) and their integration strategy via vcpkg.
+- **[API Overview](API-Overview)** - Comprehensive explanation of the SDK's module boundaries, runners, ownership model, and threading behavior.
+- **[Dependencies](Dependencies)** - Lists the required and optional libraries (e.g., Boost, jsoncons, OpenSSL) and their integration strategy via vcpkg.
 
 ## Policies & Security
 
-- **[Security Notes and Defaults](security)** - Covers origin validation, token storage expectations, SSRF safeguards, URL validation, and runtime limits.
-- **[Version Policy](version_policy)** - Explains how the SDK tracks MCP protocol revisions (e.g., `2025-11-25`), fallback mechanics, and legacy compatibility.
-- **[Schema Pinning](schema_pinning)** - Details how the SDK embeds and validates against a pinned copy of the canonical MCP JSON Schema.
+- **[Security Notes and Defaults](Security)** - Covers origin validation, token storage expectations, SSRF safeguards, URL validation, and runtime limits.
+- **[Version Policy](Version-Policy)** - Explains how the SDK tracks MCP protocol revisions (e.g., `2025-11-25`), fallback mechanics, and legacy compatibility.
+- **[Schema Pinning](Schema-Pinning)** - Details how the SDK embeds and validates against a pinned copy of the canonical MCP JSON Schema.
 
 ## Maintenance
 
-- **[vcpkg Upstream Checklist](vcpkg_upstream_checklist)** - Guidelines for maintaining and submitting the vcpkg port upstream.
+- **[vcpkg Upstream Checklist](vcpkg-Upstream-Checklist)** - Guidelines for maintaining and submitting the vcpkg port upstream.
 
 ---
 
